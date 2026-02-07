@@ -1,0 +1,9 @@
+{
+  "info": {
+    "name": "Cosmic Watch - Postman Collection",
+    "_postman_id": "00000000-0000-0000-0000-000000000000",
+    "description": "No local backend included. Supabase is used as a hosted backend. Add requests here if you deploy a server API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": []
+}
